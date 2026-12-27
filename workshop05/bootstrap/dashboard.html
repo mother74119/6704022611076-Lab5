@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | My Web</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <style>
+      :root {
+        --bs-primary: #1e5aa8;
+        --bs-primary-rgb: 30, 90, 168;
+      }
+      body {
+        font-family: "Sarabun", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-light">
+    <header class="bg-primary text-white p-3">
+      <p class="mb-0 fw-bold">เทพอนันต์ ประเสริฐสังข์</p>
+      <p class="mb-0">Dashboard กิจกรรมชมรม</p>
+    </header>
+
+    <div class="container-fluid">
+      <div class="row">
+        <nav class="col-12 col-md-3 col-lg-2 p-3 bg-white border-bottom border-md-end">
+          <div class="nav nav-pills flex-md-column gap-1">
+            <a class="nav-link" href="../../index.html">หน้าแรก</a>
+            <a class="nav-link" href="../../register.html">สมัครกิจกรรม</a>
+            <a class="nav-link active" aria-current="page" href="dashboard.html">Dashboard</a>
+          </div>
+        </nav>
+
+        <main class="col-12 col-md-9 col-lg-7 p-3">
+          <h1 class="h2 mb-3">ภาพรวมการสมัคร</h1>
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <div class="card border-start border-warning border-4">
+                <div class="card-body">
+                  <h2 class="h6 text-secondary">ผู้สมัครทั้งหมด</h2>
+                  <p class="fs-2 fw-bold text-primary mb-0">145</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="card border-start border-warning border-4">
+                <div class="card-body">
+                  <h2 class="h6 text-secondary">สมัครวันนี้</h2>
+                  <p class="fs-2 fw-bold text-primary mb-0">18</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="card border-start border-warning border-4">
+                <div class="card-body">
+                  <h2 class="h6 text-secondary">ที่นั่งเหลือ</h2>
+                  <p class="fs-2 fw-bold text-primary mb-0">35</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="card border-start border-warning border-4">
+                <div class="card-body">
+                  <h2 class="h6 text-secondary">กิจกรรมที่เปิดรับ</h2>
+                  <p class="fs-2 fw-bold text-primary mb-0">4</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="mt-4">
+            <img
+              class="img-fluid rounded border"
+              src="images/chart-480.png"
+              srcset="
+                images/chart-480.png   480w,
+                images/chart-960.png   960w,
+                images/chart-1440.png 1440w
+              "
+              sizes="(min-width: 1024px) 60vw, (min-width: 768px) 70vw, 100vw"
+              alt="กราฟจำนวนผู้สมัคร"
+            />
+            <figcaption class="text-secondary mt-1">
+              จำนวนผู้สมัครรายวัน 7 วันล่าสุด
+            </figcaption>
+          </figure>
+        </main>
+
+        <aside class="col-12 col-md-9 offset-md-3 col-lg-3 offset-lg-0 p-3">
+          <h2 class="h4 mb-3">ผู้สมัครล่าสุด</h2>
+          <ul class="list-group">
+            <li class="list-group-item">สมหญิง รักเรียน • ค่ายเว็บ</li>
+            <li class="list-group-item">วิชัย มั่นคง • ค่ายเว็บ</li>
+            <li class="list-group-item">มาลี ดีใจ • ชมรมจัด</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+    <footer class="text-center text-secondary p-3">
+      <p class="mb-0">© 2026 เทพอนันต์ ประเสริฐสังข์</p>
+    </footer>
+  </body>
+</html>
